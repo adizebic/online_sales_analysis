@@ -1,6 +1,6 @@
 from product import Product
 from product_manager import ProductManager
-
+from cart import Cart
 manager = ProductManager()
 
 p1 = Product("Laptop", 1200, 5)
@@ -13,3 +13,9 @@ manager.add_product(p3)
 
 manager.display_products()
 print("Ukupna vrednost inventara:", manager.total_inventory_value())
+cart= Cart()
+cart.add_to_cart(p1)    
+cart.add_to_cart(p2)
+cart.add_to_cart(p3)
+cart.display_cart()
+print("Ukupna cena u korpi:", cart.total_price())
